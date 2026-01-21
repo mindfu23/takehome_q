@@ -1,27 +1,39 @@
+**Author:** James Beach  
+**Assessment for:** Friendli.ai Technical Writer Position
+
 This is in response to the take-home questionnaire for James Beach, for a position as technical writer.
 
-The approach I took was to query several different AI responses, synthesize them, then have another AI assess the results. And then, look over the responses so that I understood the differences and why.
+**Background**
 
-In doing this, a couple of potential difficulties with answers from some engines emerged. In specifics, a potential pitfall occurred with some answers that centered around Boolean handling in Python:
+You are working in a large monorepo and notice that many functions share a common signature: each accepts a dictionary with string keys and whole number values. These functions appear across a variety of contexts, including API services, data processing pipelines, CLI tools, and scheduled billing jobs. To improve the team’s developer experience and reduce duplicated validation logic, you decide to introduce a shared utility.
+
+**Problem**
+Your task is to implement a Python 3.11+ decorator that ensures only variables of type
+dict[str, int] are passed to the wrapped function.
+
+**My Approach*
+The approach I took to answer this question was to query several different AI responses, synthesize them, then have another AI assess the results. At that point I looked over the the intial responses and their synthesis, to understand the differences and why. I then took what seemed to be the most sensible of the steps offered, and moved forward.
+
+In the process, a couple of potential difficulties with answers from some engines emerged. In specifics, a potential pitfall occurred with some answers that centered around Boolean handling in Python:
 
 isinstance(True, int)   # Returns True!
 isinstance(False, int)  # Returns True!
 
 This is because of a historial quirk in python, where bool is a subclass of int. Some solutions would incorrectly accept {"count": True} as valid. Others correctly rejected it. 
 
-Another problem that emerged with some answers were designs that only validated items that already were dicts. One model response (Gemini) used type hints instead, which can be a more correct approach. 
+Another problem with some answers were designs that only validated items that already were dicts. One model response (Gemini) used type hints instead, which can be a more correct approach. 
 
-This effort took up the total 15 minutes. :) So the results are presented below. If I were to approach this as more formal document, I would dive more deeply into these details. Questions such as how Python might have started out using Boolean values in this way, how the type hints approach might work better, and similar would be great just for my own understanding as well as potentially informative for others. 
+This effort took up the total 15 minutes. :) So the results are presented below. If I were to approach this as a more formal document, I would dive more deeply into these details. Questions such as how Python might have started out using Boolean values in this way, how the type hints approach might work better, and similar. Being more deeply familiar with these sorts of details is very beneficial for my own understanding, as well as potentially informative for others. 
 
-Below is a more detailed set of information for this specific solution. 
+**Solution**
 
+Following is more detailed information for this specific solution. 
 
 # dict[str, int] Validation Decorator
 
 A Python 3.11+ decorator that ensures function arguments are of type `dict[str, int]`.
 
-**Author:** James Beach  
-**Assessment for:** Friendli.ai Technical Writer Position
+
 
 ---
 
