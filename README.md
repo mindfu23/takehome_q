@@ -8,10 +8,12 @@ This is in response to the take-home questionnaire for James Beach, for a positi
 You are working in a large monorepo and notice that many functions share a common signature: each accepts a dictionary with string keys and whole number values. These functions appear across a variety of contexts, including API services, data processing pipelines, CLI tools, and scheduled billing jobs. To improve the team’s developer experience and reduce duplicated validation logic, you decide to introduce a shared utility.
 
 **Problem**
+
 Your task is to implement a Python 3.11+ decorator that ensures only variables of type
 dict[str, int] are passed to the wrapped function.
 
 **My Approach**
+
 The approach I took to answer this question was to query several different AI responses, synthesize them, then have another AI assess the results. At that point I looked over the the intial responses and their synthesis, to understand the differences and why. I then took what seemed to be the most sensible of the steps offered, and moved forward.
 
 In the process, a couple of potential difficulties with answers from some engines emerged. In specifics, a potential pitfall occurred with some answers that centered around Boolean handling in Python:
