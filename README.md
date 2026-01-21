@@ -25,7 +25,7 @@ This is because of a historial quirk in python, where bool is a subclass of int.
 
 Another problem with some answers were designs that only validated items that already were dicts. One model response (Gemini) used type hints instead, which can be a more correct approach. 
 
-This effort took up the total 15 minutes. :) So the results are presented below. If I were to approach this as a more formal document, I would dive more deeply into these details. Questions such as how Python might have started out using Boolean values in this way, how the type hints approach might work better, and similar. Being more deeply familiar with these sorts of details is very beneficial for my own understanding, as well as potentially informative for others. 
+This effort took up the total 15 minutes. :) So the results are presented below. If I were to approach this as a more formal document, I would dive more deeply into these details. In specifics, I would go deeper into why Python might have started out using Boolean values in this way, and how the type hints approach might work better, and similar. Being more deeply familiar with details like these greatly benefits my own understanding, as well as being potentially informative for others. 
 
 **Solution**
 
