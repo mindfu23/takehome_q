@@ -41,7 +41,7 @@ A Python 3.11+ decorator that ensures function arguments are of type `dict[str, 
 
 ## Problem Statement
 
-In a large monorepo, many functions share a common signature: they accept dictionaries with string keys and integer values (`dict[str, int]`). These functions appear across:
+In a large monorepo, many functions can share a common signature. They accept dictionaries with string keys and integer values (`dict[str, int]`). These functions appear across:
 
 - API services
 - Data processing pipelines
@@ -56,7 +56,7 @@ This decorator provides **shared validation logic** to improve developer experie
 
 ### Installation
 
-No external dependencies required. Copy `validate_dict_str_int.py` into your project.
+No external dependencies are required. Copy `validate_dict_str_int.py` into your project.
 
 ### Basic Usage
 
@@ -101,7 +101,7 @@ pytest test_validate_dict_str_int.py -v
 
 ### Why use type hints to determine what to validate?
 
-The decorator inspects the function's type hints and only validates arguments annotated as `dict[str, int]`. This is more precise than validating "all dicts":
+The decorator inspects the function's type hints, and only validates arguments annotated as `dict[str, int]`. This is more precise than validating "all dicts":
 
 ```python
 @validate_dict_str_int
@@ -122,7 +122,7 @@ For most business logic (counts, prices, quantities), accepting `True` as "1" wo
 
 ### Why use a custom exception?
 
-`DictValidationError` (a subclass of `TypeError`) allows calling code to catch validation errors specifically while still being compatible with generic `TypeError` handling.
+`DictValidationError` (a subclass of `TypeError`) allows calling code to catch validation errors specifically, while still being compatible with generic `TypeError` handling.
 
 ---
 
