@@ -14,7 +14,7 @@ dict[str, int] are passed to the wrapped function.
 
 **My Approach**
 
-The approach I took to answer this question was to query several different AI responses, synthesize them, then have another AI assess the results. At that point I looked over the the intial responses and their synthesis, to understand the differences and why. I then took what seemed to be the most sensible of the steps offered, and moved forward.
+The approach I took to answer this question was to query several different publicly available AI models, synthesize them, and then have another AI assess the results. At that point I looked over the the intial responses and their synthesis, to understand the differences and why. I then took what seemed to be the most sensible of the steps offered, and moved forward.
 
 In the process, a couple of potential difficulties with answers from some engines emerged. In specifics, a potential pitfall occurred with some answers that centered around Boolean handling in Python:
 
